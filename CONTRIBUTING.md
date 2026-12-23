@@ -1,6 +1,6 @@
 # Contributing
 
-Commit messages, branch names, pull requests, issues and documentation are written in English. Chinese appears only in the data files, or when quoting an entry that is being discussed.
+Commit messages, branch names, pull requests and documentation are written in English, quoting Chinese entries where needed. Issues may be written in English or Chinese.
 
 ## Commits
 
