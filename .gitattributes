@@ -1,0 +1,4 @@
+* text=auto eol=lf
+# Snapshots are identified by their SHA-256, so data files are stored byte for byte.
+packs/** -text
+sources/** -text

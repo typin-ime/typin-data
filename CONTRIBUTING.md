@@ -1,0 +1,49 @@
+# Contributing
+
+Commit messages, branch names, pull requests, issues and documentation are written in English. Chinese appears only in the data files, or when quoting an entry that is being discussed.
+
+## Commits
+
+Use [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/):
+
+```text
+<type>(<scope>): <subject>
+
+<body>
+```
+
+| Type | Use for |
+|---|---|
+| `feat` | A new pack or new entries |
+| `fix` | A wrong entry, reading or name |
+| `data` | A regenerated pack or a refreshed snapshot |
+| `docs` | Documentation |
+| `refactor` | Moving or restructuring without changing the data |
+| `ci`, `chore` | Automation and maintenance |
+| `revert` | Undoing an earlier commit |
+
+- The scope is the pack or source, such as `anime-games`. Leave it out for repository-wide changes.
+- The subject is imperative, starts in lower case and has no trailing period. The whole header is at most 72 characters.
+- The body says what changed and why, wrapped at 72 characters. Data changes name the source, the snapshot date and its SHA-256.
+- Breaking format changes add `!` after the type or scope and a `BREAKING CHANGE:` footer.
+- Keep one logical change per commit.
+
+Example:
+
+```text
+data(anime-games): refresh snapshot to 2027-01-15
+
+Pick up titles licensed in Taiwan since the previous snapshot.
+
+Snapshot SHA-256: <sha256>
+```
+
+## Pull requests
+
+1. Branch from `main` as `<type>/<short-kebab-description>`, such as `fix/wrong-reading`.
+2. Give the pull request a title in the commit format. It becomes the commit message, because pull requests are squash-merged.
+3. Do not push to `main` directly.
+
+## Data sources
+
+Every entry must come from a source whose license allows redistribution and modification. Non-commercial, no-derivatives and unclearly licensed sources cannot be accepted. Record the source and license in the pack header.
