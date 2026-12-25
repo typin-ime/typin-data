@@ -4,6 +4,8 @@ Phrase packs for [Typin](https://github.com/typin-ime/typin), an offline Zhuyin 
 
 Code and data are kept apart on purpose: the engine is MIT OR Apache-2.0, while the data here keeps the licenses of its sources.
 
+To use a pack, import its `<pack>.txt` file in 「Typin 設定」 › 「詞庫」.
+
 ## Contents
 
 | Path | Contents |
@@ -53,6 +55,8 @@ The same snapshot and base dictionary always produce the same files.
 | `sources/*/items.tsv`, `sources/*/surnames.txt` (Wikidata) | [CC0 1.0](LICENSES/CC0-1.0.txt) |
 | `sources/*/STPhrases.txt`, `STCharacters.txt`, `TWVariants.txt` ([OpenCC](https://github.com/BYVoid/OpenCC)) | [Apache-2.0](LICENSES/Apache-2.0.txt) |
 
-## Contributing
+## Help and contributing
 
-See [CONTRIBUTING.md](CONTRIBUTING.md).
+- Wrong readings and names, or missing words: [open an issue](https://github.com/typin-ime/typin-data/issues/new/choose), in Chinese or English.
+- Problems with the program: report them in [typin](https://github.com/typin-ime/typin/issues/new/choose).
+- Changing the data: see [CONTRIBUTING.md](CONTRIBUTING.md).
