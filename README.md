@@ -1,6 +1,6 @@
 # typin-data
 
-Phrase packs for [Typin](https://github.com/chenmmh/typin), an offline Zhuyin (Bopomofo) input method for Taiwan, together with the source snapshots they are built from.
+Phrase packs for [Typin](https://github.com/typin-ime/typin), an offline Zhuyin (Bopomofo) input method for Taiwan, together with the source snapshots they are built from.
 
 Code and data are kept apart on purpose: the engine is MIT OR Apache-2.0, while the data here keeps the licenses of its sources.
 
