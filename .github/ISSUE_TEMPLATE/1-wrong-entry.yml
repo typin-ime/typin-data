@@ -1,0 +1,27 @@
+name: 注音或名稱有錯 / Wrong reading or name
+description: 主題詞庫裡的詞，注音標錯或不是台灣的用法
+labels: [bug]
+body:
+  - type: input
+    id: entry
+    attributes:
+      label: 哪個詞 / Entry
+    validations:
+      required: true
+  - type: input
+    id: correct
+    attributes:
+      label: 正確的注音或名稱 / Correct reading or name
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: 依據 / Source
+      description: 名稱請附上能看出是台灣用法的網址，例如代理商或出版社。
+  - type: input
+    id: pack
+    attributes:
+      label: 主題詞庫與版本 / Pack and version
+      description: 在「Typin 設定」的「詞庫」展開就看得到。
+      placeholder: 動漫與遊戲 2026-12-23

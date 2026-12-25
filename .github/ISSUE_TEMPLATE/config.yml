@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 輸入法本身的問題 / Problems with the program
+    url: https://github.com/typin-ime/typin/issues/new/choose
+    about: 當掉、選錯字、設定的問題，請回報到程式的 repo。Please report these in the program's repository.
