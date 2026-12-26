@@ -4,23 +4,27 @@ Phrase packs for [Typin](https://github.com/typin-ime/typin), an offline Zhuyin 
 
 Code and data are kept apart on purpose: the engine is MIT OR Apache-2.0, while the data here keeps the licenses of its sources.
 
-To use a pack, import its `<pack>.txt` file in 「Typin 設定」 › 「詞庫」.
+To install a pack group, run this in a checkout of Typin, then choose the packs in 「Typin 設定」 › 「詞庫」:
+
+```sh
+cargo run --release -p ime-tools -- install-packs --from <typin-data>/packs/anime-games
+```
 
 ## Contents
 
 | Path | Contents |
 |---|---|
-| `packs/anime-games/` | Works, characters and moves from anime, manga and games: 21,502 phrases |
-| `sources/anime-games/` | The snapshot the pack is generated from, taken on 2026-12-23 |
+| `packs/anime-games/` | Works, characters and moves from anime, manga and games: 21,502 phrases in 38 packs, by kind and by series |
+| `sources/anime-games/` | The snapshot the packs are generated from, taken on 2026-12-23, with relations between works from 2026-12-25 |
 
-Files of a pack:
+Files of a pack group:
 
 | File | Contents |
 |---|---|
-| `<pack>.txt` | The phrase pack: one phrase and its Zhuyin reading per line. The header records name, version, sources and license |
-| `<pack>.NOTICE.txt` | License and attribution, including the revision of every Wikipedia page used. Must accompany the pack when it is redistributed |
-| `<pack>.pending.tsv` | Names not confirmed to be the Taiwanese ones. Not part of the pack |
-| `<pack>.readings.txt` | Phrases with uncertain or missing readings, for review |
+| `<group>-<pack>.txt` | A phrase pack: one phrase and its Zhuyin reading per line. The header records name, version, sources, license and group. A phrase can be in several packs of a group |
+| `<group>.NOTICE.txt` | License and attribution, including the revision of every Wikipedia page used. Must accompany the packs when they are redistributed |
+| `<group>.pending.tsv` | Names not confirmed to be the Taiwanese ones. Not part of any pack |
+| `<group>.readings.txt` | Phrases with uncertain or missing readings, for review |
 
 Files of a snapshot:
 
@@ -30,18 +34,19 @@ Files of a snapshot:
 | `rules.tsv` | Regional wording rules from Chinese Wikipedia, with page revisions |
 | `surnames.txt` | Japanese surnames from Wikidata |
 | `STPhrases.txt`, `STCharacters.txt`, `TWVariants.txt` | OpenCC dictionaries, unmodified |
-| `source.tsv` | Snapshot date, OpenCC version and SHA-256 of the snapshot |
+| `series.tsv` | Which work or series each Wikidata item belongs to |
+| `source.tsv` | Snapshot dates, OpenCC version and SHA-256 of the snapshot |
 
 ## Naming policy
 
-Packs contain only the names used in Taiwan. Names from other regions are left out, even as aliases, and names that cannot be confirmed go to `<pack>.pending.tsv`.
+Packs contain only the names used in Taiwan. Names from other regions are left out, even as aliases, and names that cannot be confirmed go to `<group>.pending.tsv`.
 
 ## Rebuilding a pack
 
 Packs are generated, not edited by hand. In a checkout of Typin that has a base dictionary at `data/base.dict`, run:
 
 ```sh
-cargo run --release -p ime-tools -- build-pack --source <typin-data>/sources/anime-games --out anime-games.txt
+cargo run --release -p ime-tools -- build-pack --source <typin-data>/sources/anime-games --out <typin-data>/packs/anime-games
 ```
 
 The same snapshot and base dictionary always produce the same files.
@@ -52,7 +57,7 @@ The same snapshot and base dictionary always produce the same files.
 |---|---|
 | `packs/` | [CC BY-SA 4.0](LICENSES/CC-BY-SA-4.0.txt) |
 | `sources/*/rules.tsv` (Chinese Wikipedia) | [CC BY-SA 4.0](LICENSES/CC-BY-SA-4.0.txt) |
-| `sources/*/items.tsv`, `sources/*/surnames.txt` (Wikidata) | [CC0 1.0](LICENSES/CC0-1.0.txt) |
+| `sources/*/items.tsv`, `sources/*/series.tsv`, `sources/*/surnames.txt` (Wikidata) | [CC0 1.0](LICENSES/CC0-1.0.txt) |
 | `sources/*/STPhrases.txt`, `STCharacters.txt`, `TWVariants.txt` ([OpenCC](https://github.com/BYVoid/OpenCC)) | [Apache-2.0](LICENSES/Apache-2.0.txt) |
 
 ## Help and contributing
