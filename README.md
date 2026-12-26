@@ -1,6 +1,6 @@
 # typin-data
 
-Phrase packs for [Typin](https://github.com/typin-ime/typin), an offline Zhuyin (Bopomofo) input method for Taiwan, together with the source snapshots they are built from.
+Phrase packs for [Typin](https://github.com/typin-ime/typin), an offline Zhuyin (Bopomofo) input method for Taiwan, together with the source snapshots most of them are built from.
 
 Code and data are kept apart on purpose: the engine is MIT OR Apache-2.0, while the data here keeps the licenses of its sources.
 
@@ -10,7 +10,7 @@ To install a pack group, run this in a checkout of Typin, then choose the packs 
 cargo run --release -p ime-tools -- install-packs --from <typin-data>/packs/anime-games
 ```
 
-Use `packs/taiwan-places` for the pack of Taiwanese places and roads.
+Use `packs/taiwan-places` for the pack of Taiwanese places and roads, or `packs/slang` for the pack of slang.
 
 ## Contents
 
@@ -18,6 +18,7 @@ Use `packs/taiwan-places` for the pack of Taiwanese places and roads.
 |---|---|
 | `packs/anime-games/` | Works, characters and moves from anime, manga and games: 21,502 phrases in 38 packs, by kind and by series |
 | `packs/taiwan-places/` | Counties, towns, villages and roads of Taiwan: 23,616 names in one pack |
+| `packs/slang/` | Slang used online and in daily life in Taiwan: 257 words in one pack, written by hand |
 | `sources/anime-games/` | The snapshot the packs are generated from, taken on 2026-12-23, with relations between works from 2026-12-25 |
 | `sources/taiwan-places/` | The snapshot of government data the places are generated from, taken on 2026-12-26 |
 
@@ -56,7 +57,7 @@ Packs contain only the names used in Taiwan. Names from other regions are left o
 
 ## Rebuilding a pack
 
-Packs are generated, not edited by hand. In a checkout of Typin that has a base dictionary at `data/base.dict`, run:
+`packs/slang/slang.txt` is written by hand and has no source snapshot. The other packs are generated, not edited by hand. In a checkout of Typin that has a base dictionary at `data/base.dict`, run:
 
 ```sh
 cargo run --release -p ime-tools -- build-pack --source <typin-data>/sources/anime-games --out <typin-data>/packs/anime-games
@@ -73,6 +74,7 @@ The same snapshot and base dictionary always produce the same files.
 | `sources/*/rules.tsv` (Chinese Wikipedia) | [CC BY-SA 4.0](LICENSES/CC-BY-SA-4.0.txt) |
 | `sources/*/items.tsv`, `sources/*/series.tsv`, `sources/*/surnames.txt` (Wikidata) | [CC0 1.0](LICENSES/CC0-1.0.txt) |
 | `sources/*/STPhrases.txt`, `STCharacters.txt`, `TWVariants.txt` ([OpenCC](https://github.com/BYVoid/OpenCC)) | [Apache-2.0](LICENSES/Apache-2.0.txt) |
+| `packs/slang/` | [CC0 1.0](LICENSES/CC0-1.0.txt) |
 | `packs/taiwan-places/`, `sources/taiwan-places/` (Ministry of the Interior, Taiwan) | [Open Government Data License, version 1.0](https://data.gov.tw/license) |
 
 ## Help and contributing
