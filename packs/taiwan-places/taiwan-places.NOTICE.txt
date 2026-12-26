@@ -1,0 +1,10 @@
+主題詞庫「台灣地名與路名」（2026-12-26）由 ime-tools build-places 產生：取出地名，統一異體字並標上注音。
+
+來源：
+- 內政部戶政司 2026 全國路名資料（115 年版）
+  https://data.gov.tw/dataset/35321
+- 內政部國土測繪中心 2026 代碼服務－縣市、鄉鎮市區與村里清單（2026-12-26 取得）
+  https://data.gov.tw/dataset/102011、https://data.gov.tw/dataset/102017
+
+此開放資料依政府資料開放授權條款 (Open Government Data License) 進行公眾釋出，使用者於遵守本條款各項規定之前提下，得利用之。
+政府資料開放授權條款：https://data.gov.tw/license
