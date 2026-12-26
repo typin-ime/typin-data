@@ -10,23 +10,28 @@ To install a pack group, run this in a checkout of Typin, then choose the packs 
 cargo run --release -p ime-tools -- install-packs --from <typin-data>/packs/anime-games
 ```
 
+Use `packs/taiwan-places` for the pack of Taiwanese places and roads.
+
 ## Contents
 
 | Path | Contents |
 |---|---|
 | `packs/anime-games/` | Works, characters and moves from anime, manga and games: 21,502 phrases in 38 packs, by kind and by series |
+| `packs/taiwan-places/` | Counties, towns, villages and roads of Taiwan: 23,616 names in one pack |
 | `sources/anime-games/` | The snapshot the packs are generated from, taken on 2026-12-23, with relations between works from 2026-12-25 |
+| `sources/taiwan-places/` | The snapshot of government data the places are generated from, taken on 2026-12-26 |
 
 Files of a pack group:
 
 | File | Contents |
 |---|---|
-| `<group>-<pack>.txt` | A phrase pack: one phrase and its Zhuyin reading per line. The header records name, version, sources, license and group. A phrase can be in several packs of a group |
-| `<group>.NOTICE.txt` | License and attribution, including the revision of every Wikipedia page used. Must accompany the packs when they are redistributed |
+| `<group>-<pack>.txt`, or `<group>.txt` for a single pack | A phrase pack: one phrase and its Zhuyin reading per line. The header records name, version, sources, license and group. A phrase can be in several packs of a group |
+| `<group>.NOTICE.txt` | License and attribution, including the revision of every Wikipedia page used, if any. Must accompany the packs when they are redistributed |
 | `<group>.pending.tsv` | Names not confirmed to be the Taiwanese ones. Not part of any pack |
+| `<group>.dropped.tsv` | Names left out of the pack, with the reason |
 | `<group>.readings.txt` | Phrases with uncertain or missing readings, for review |
 
-Files of a snapshot:
+Files of the `anime-games` snapshot:
 
 | File | Contents |
 |---|---|
@@ -36,6 +41,14 @@ Files of a snapshot:
 | `STPhrases.txt`, `STCharacters.txt`, `TWVariants.txt` | OpenCC dictionaries, unmodified |
 | `series.tsv` | Which work or series each Wikidata item belongs to |
 | `source.tsv` | Snapshot dates, OpenCC version and SHA-256 of the snapshot |
+
+Files of the `taiwan-places` snapshot:
+
+| File | Contents |
+|---|---|
+| `places.tsv` | Counties, towns and villages, from the National Land Surveying and Mapping Center |
+| `roads.tsv` | Roads by town, from the Department of Household Registration |
+| `source.tsv` | Snapshot date, edition of the road list and SHA-256 of the snapshot |
 
 ## Naming policy
 
@@ -47,6 +60,7 @@ Packs are generated, not edited by hand. In a checkout of Typin that has a base 
 
 ```sh
 cargo run --release -p ime-tools -- build-pack --source <typin-data>/sources/anime-games --out <typin-data>/packs/anime-games
+cargo run --release -p ime-tools -- build-places --source <typin-data>/sources/taiwan-places --out <typin-data>/packs/taiwan-places
 ```
 
 The same snapshot and base dictionary always produce the same files.
@@ -55,10 +69,11 @@ The same snapshot and base dictionary always produce the same files.
 
 | Data | License |
 |---|---|
-| `packs/` | [CC BY-SA 4.0](LICENSES/CC-BY-SA-4.0.txt) |
+| `packs/anime-games/` | [CC BY-SA 4.0](LICENSES/CC-BY-SA-4.0.txt) |
 | `sources/*/rules.tsv` (Chinese Wikipedia) | [CC BY-SA 4.0](LICENSES/CC-BY-SA-4.0.txt) |
 | `sources/*/items.tsv`, `sources/*/series.tsv`, `sources/*/surnames.txt` (Wikidata) | [CC0 1.0](LICENSES/CC0-1.0.txt) |
 | `sources/*/STPhrases.txt`, `STCharacters.txt`, `TWVariants.txt` ([OpenCC](https://github.com/BYVoid/OpenCC)) | [Apache-2.0](LICENSES/Apache-2.0.txt) |
+| `packs/taiwan-places/`, `sources/taiwan-places/` (Ministry of the Interior, Taiwan) | [Open Government Data License, version 1.0](https://data.gov.tw/license) |
 
 ## Help and contributing
 
