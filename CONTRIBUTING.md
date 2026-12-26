@@ -10,7 +10,9 @@ Problems with the program itself belong in [typin](https://github.com/typin-ime/
 
 ## Before you start
 
-Packs are generated, so an edit to a file in `packs/` is lost the next time it is built. Correct the source instead, or change the rules in [`ime-tools`](https://github.com/typin-ime/typin/blob/main/docs/official-packs.md), and then rebuild the pack as described in the [README](README.md#rebuilding-a-pack).
+Edit `packs/slang/slang.txt` directly, one word and its reading per line. Leave out swear words, insults, and sexual or political terms.
+
+The other packs are generated, so an edit to their files in `packs/` is lost the next time it is built. Correct the source instead, or change the rules in [`ime-tools`](https://github.com/typin-ime/typin/blob/main/docs/official-packs.md), and then rebuild the pack as described in the [README](README.md#rebuilding-a-pack).
 
 ## Language
 
