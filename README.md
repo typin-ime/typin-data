@@ -76,11 +76,11 @@ The same snapshot and base dictionary always produce the same files.
 | `sources/*/items.tsv`, `sources/*/series.tsv`, `sources/*/surnames.txt` (Wikidata) | [CC0 1.0](LICENSES/CC0-1.0.txt) |
 | `sources/*/STPhrases.txt`, `STCharacters.txt`, `TWVariants.txt` ([OpenCC](https://github.com/BYVoid/OpenCC)) | [Apache-2.0](LICENSES/Apache-2.0.txt) |
 | `packs/slang/` | [CC0 1.0](LICENSES/CC0-1.0.txt) |
-| `community/` | The one written at the top of each list |
+| `community/` | [CC0 1.0](LICENSES/CC0-1.0.txt) |
 | `packs/taiwan-places/`, `sources/taiwan-places/` (Ministry of the Interior, Taiwan) | [Open Government Data License, version 1.0](https://data.gov.tw/license) |
 
 ## Help and contributing
 
-- Wrong readings and names, or missing words: [open an issue](https://github.com/typin-ime/typin-data/issues/new/choose), in Chinese or English.
+- Wrong readings and names, missing words, or a list you wish for: [open an issue](https://github.com/typin-ime/typin-data/issues/new/choose), in Chinese or English.
 - Problems with the program: report them in [typin](https://github.com/typin-ime/typin/issues/new/choose).
 - Changing the data: see [CONTRIBUTING.md](CONTRIBUTING.md).

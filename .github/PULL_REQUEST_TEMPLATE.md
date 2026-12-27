@@ -15,3 +15,4 @@ Delete the lines that do not apply.
 - [ ] The pack was rebuilt from the snapshot, not edited by hand
 - [ ] `<pack>.NOTICE.txt` is updated
 - [ ] Names are the ones used in Taiwan
+- [ ] For a list in `community/`: I picked the words myself and release them under CC0 1.0
