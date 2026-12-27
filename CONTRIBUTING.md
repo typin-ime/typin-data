@@ -8,7 +8,11 @@ Thank you for helping with Typin's data. You do not have to change any files: re
 
 Problems with the program itself belong in [typin](https://github.com/typin-ime/typin/issues/new/choose).
 
-## Before you start
+## Adding your own list
+
+The easiest way to add words on a new subject is a list in `community/`: one text file, split into small packs if you like, with no tools to install. [community/README.md](community/README.md) shows the format. Pick the words yourself: sharing a list releases it under CC0 1.0. Leave out swear words, insults, and sexual or political terms.
+
+## Changing the official packs
 
 Edit `packs/slang/slang.txt` directly, one word and its reading per line. Leave out swear words, insults, and sexual or political terms.
 
@@ -68,7 +72,7 @@ Nobody pushes to `main` directly.
 
 ## Data sources
 
-Every entry must come from a source whose license allows redistribution and modification. Non-commercial, no-derivatives and unclearly licensed sources cannot be accepted. Record the source and license in the pack header.
+Every entry must come from a source whose license allows redistribution and modification. Non-commercial, no-derivatives and unclearly licensed sources cannot be accepted. Record the source and license in the pack header. Lists in `community/` are the exception: they hold only words picked by their authors, and need no such header.
 
 ## Conduct
 
@@ -76,4 +80,4 @@ The [code of conduct](https://github.com/typin-ime/typin/blob/main/CODE_OF_CONDU
 
 ## License
 
-By contributing, you agree that your contribution is licensed under the license of the files it changes, as listed in the [README](README.md#licenses).
+By contributing, you agree that your contribution is licensed under the license of the files it changes, as listed in the [README](README.md#licenses). For lists in `community/` that is CC0 1.0.

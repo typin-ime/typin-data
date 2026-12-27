@@ -19,6 +19,7 @@ Use `packs/taiwan-places` for the pack of Taiwanese places and roads, or `packs/
 | `packs/anime-games/` | Works, characters and moves from anime, manga and games: 21,494 phrases in 36 packs, one per series |
 | `packs/taiwan-places/` | Counties, towns, villages and roads of Taiwan: 23,616 names in one pack |
 | `packs/slang/` | Slang used online and in daily life in Taiwan: 257 words in one pack, written by hand |
+| `community/` | Lists written by contributors, to download and import. See [how to add one](community/README.md) |
 | `sources/anime-games/` | The snapshot the packs are generated from, taken on 2026-12-23, with relations between works from 2026-12-25 |
 | `sources/taiwan-places/` | The snapshot of government data the places are generated from, taken on 2026-12-26 |
 
@@ -75,10 +76,11 @@ The same snapshot and base dictionary always produce the same files.
 | `sources/*/items.tsv`, `sources/*/series.tsv`, `sources/*/surnames.txt` (Wikidata) | [CC0 1.0](LICENSES/CC0-1.0.txt) |
 | `sources/*/STPhrases.txt`, `STCharacters.txt`, `TWVariants.txt` ([OpenCC](https://github.com/BYVoid/OpenCC)) | [Apache-2.0](LICENSES/Apache-2.0.txt) |
 | `packs/slang/` | [CC0 1.0](LICENSES/CC0-1.0.txt) |
+| `community/` | [CC0 1.0](LICENSES/CC0-1.0.txt) |
 | `packs/taiwan-places/`, `sources/taiwan-places/` (Ministry of the Interior, Taiwan) | [Open Government Data License, version 1.0](https://data.gov.tw/license) |
 
 ## Help and contributing
 
-- Wrong readings and names, or missing words: [open an issue](https://github.com/typin-ime/typin-data/issues/new/choose), in Chinese or English.
+- Wrong readings and names, missing words, or a list you wish for: [open an issue](https://github.com/typin-ime/typin-data/issues/new/choose), in Chinese or English.
 - Problems with the program: report them in [typin](https://github.com/typin-ime/typin/issues/new/choose).
 - Changing the data: see [CONTRIBUTING.md](CONTRIBUTING.md).
