@@ -16,7 +16,7 @@ Use `packs/taiwan-places` for the pack of Taiwanese places and roads, or `packs/
 
 | Path | Contents |
 |---|---|
-| `packs/anime-games/` | Works, characters and moves from anime, manga and games: 21,502 phrases in 38 packs, by kind and by series |
+| `packs/anime-games/` | Works, characters and moves from anime, manga and games: 21,494 phrases in 36 packs, one per series |
 | `packs/taiwan-places/` | Counties, towns, villages and roads of Taiwan: 23,616 names in one pack |
 | `packs/slang/` | Slang used online and in daily life in Taiwan: 257 words in one pack, written by hand |
 | `sources/anime-games/` | The snapshot the packs are generated from, taken on 2026-12-23, with relations between works from 2026-12-25 |
