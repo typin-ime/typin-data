@@ -1,11 +1,11 @@
-name: 少了的詞，或想要的主題 / Missing words or a new pack
-description: 應該有卻打不出來的詞，或新的主題詞庫
+name: 少了的詞 / Missing words
+description: 內建的主題詞庫應該有，卻打不出來的詞
 labels: [enhancement]
 body:
   - type: textarea
     id: words
     attributes:
-      label: 哪些詞，或什麼主題 / Words or topic
+      label: 哪些詞 / Words
       description: 舉幾個詞就好。
     validations:
       required: true

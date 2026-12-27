@@ -1,0 +1,22 @@
+name: 詞庫許願 / Wish for a list
+description: 想要什麼主題的詞庫
+title: "許願："
+labels: [wish]
+body:
+  - type: markdown
+    attributes:
+      value: 先看看[大家的願望](https://github.com/typin-ime/typin-data/issues?q=is%3Aissue+label%3Awish)，有一樣的按 👍 就好。
+  - type: input
+    id: topic
+    attributes:
+      label: 想要什麼主題 / Topic
+      placeholder: 釣魚
+    validations:
+      required: true
+  - type: textarea
+    id: words
+    attributes:
+      label: 舉幾個詞 / A few words
+      placeholder: 路亞、磯釣、白帶魚
+    validations:
+      required: true
