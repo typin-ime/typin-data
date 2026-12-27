@@ -1,5 +1,7 @@
 # Community lists
 
+English · [繁體中文](README.zh-TW.md)
+
 Phrase lists that anyone can write and share. The website of Typin lists them for download. Typin does not install them by itself: download a file, then choose 「Typin 設定」 › 「詞庫」 › 「選擇檔案」.
 
 ## Adding a list
@@ -22,7 +24,7 @@ Add one UTF-8 text file, named in lower case with hyphens, such as `community/ta
 
 | Line | Meaning |
 |---|---|
-| `# 名稱：` | Name of the list |
+| `# 名稱：` | Name of the list, at most 12 characters |
 | `## <name>` | Starts a small pack. People can turn each one on or off. Leave these out if the list does not need splitting |
 | `# 代表詞：` | Optional, under a `##` line: a few words that show what the small pack holds |
 | Everything else | One word per line, 2 to 10 Han characters. Typin adds the Zhuyin; write it after the word only when Typin gets it wrong |
