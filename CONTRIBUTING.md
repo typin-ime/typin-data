@@ -8,7 +8,11 @@ Thank you for helping with Typin's data. You do not have to change any files: re
 
 Problems with the program itself belong in [typin](https://github.com/typin-ime/typin/issues/new/choose).
 
-## Before you start
+## Adding your own list
+
+The easiest way to add words on a new subject is a list in `community/`: one text file, split into small packs if you like, with no tools to install. [community/README.md](community/README.md) shows the format. Leave out swear words, insults, and sexual or political terms.
+
+## Changing the official packs
 
 Edit `packs/slang/slang.txt` directly, one word and its reading per line. Leave out swear words, insults, and sexual or political terms.
 
