@@ -68,6 +68,12 @@ Snapshot SHA-256: <sha256>
 2. Give the pull request a title in the commit format. It becomes the commit message, because pull requests are squash-merged.
 3. Fill in the template, and say which entries change.
 
+The `check` job has to pass before merging. It checks the format of the packs and lists, not whether a reading is right. To run it yourself, with Python and nothing else to install:
+
+```sh
+python .github/scripts/check.py
+```
+
 Nobody pushes to `main` directly.
 
 ## Data sources
