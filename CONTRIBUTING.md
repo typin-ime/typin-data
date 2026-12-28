@@ -10,7 +10,7 @@ Problems with the program itself belong in [typin](https://github.com/typin-ime/
 
 ## Adding your own list
 
-The easiest way to add words on a new subject is a list in `community/`: one text file, split into small packs if you like, with no tools to install. [community/README.md](community/README.md) shows the format. Pick the words yourself: sharing a list releases it under CC0 1.0. Leave out swear words, insults, and sexual or political terms.
+The easiest way to add words on a new subject is a list in `community/`: one text file, split into small packs if you like, with no tools to install. [community/README.en.md](community/README.en.md) shows the format. Pick the words yourself: sharing a list releases it under CC0 1.0. Leave out swear words, insults, and sexual or political terms.
 
 ## Changing the official packs
 
@@ -80,4 +80,4 @@ The [code of conduct](https://github.com/typin-ime/typin/blob/main/CODE_OF_CONDU
 
 ## License
 
-By contributing, you agree that your contribution is licensed under the license of the files it changes, as listed in the [README](README.md#licenses). For lists in `community/` that is CC0 1.0.
+By contributing, you agree that your contribution is licensed under the license of the files it changes, as listed in the [README](README.en.md#licenses). For lists in `community/` that is CC0 1.0.
