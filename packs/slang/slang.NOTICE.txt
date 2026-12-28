@@ -1,0 +1,4 @@
+主題詞庫「流行語」由 Typin 專案自行編寫，沒有取用其他來源的資料。
+
+授權：CC0 1.0，不必標示出處。
+https://creativecommons.org/publicdomain/zero/1.0/
